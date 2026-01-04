@@ -1,0 +1,16 @@
+
+
+.env
+
+*.env
+/.idea
+/__pycache__
+*.pyc
+*.log
+/cache
+
+encode_key.py
+**/log.*
+Pipfile.lock
+
+*.yaml

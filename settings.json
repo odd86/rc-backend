@@ -1,0 +1,8 @@
+{
+  "base_tax": 0.2,
+  "max_dirty_units": 100,
+  "fuel_tank_capacity": 10,
+  "fuel_consumption_rate": 10,
+  "company_name_change_cost": 10,
+  "vehicle_name_change_cost": 100
+}
